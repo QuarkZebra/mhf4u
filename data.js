@@ -485,12 +485,15 @@ const COURSE = {
   /* ── UNIT 7 ─────────────────────────────────────────────── */
   {name:"Exponentials & Logarithms", days:[
     {d:1, iso:"2026-12-15", topic:"Log Review", num:"7.1", note:D("17g_TdvGCblRGAC7l1xb63KZUgtPXaXLn"), ans:"" /* key: D("1ZQL_FSBBJsillhQZUvsbEYzPEijx1Exb") */, extras:[
+      ["Core Concepts: Powers and Exponents (answers included)",D("1pn5Mm9HLPfRgS7zFWIw353iL9zaqTV3Q"),"skills"],
+      ["Core Concepts: Logarithms Are Exponents (answers included)",D("1_M_pG8edmlPvukY0psr5txu1PXOnEjYE"),"skills"],
       ["Unit 7 Prerequisite Skills (answers included)",D("14b4QE3lHaR-0bmitGCG-SJa_WcPIS4OK"),"skills"],
       ["Khan Academy: What Is a Logarithm? (7 min)","https://www.youtube.com/watch?v=Z5myJ8dg_rM","vid"],
       ["Short-cut to Solve ANY Problem","https://www.youtube.com/watch?v=dQw4w9WgXcQ","vid"],
       ["Ms. Havrot’s Videos: Exponentials & Logs","https://www.youtube.com/watch?v=w-2ku9QNYlA&list=PLGinkJ_ZMO2HQwGf8mAmHGPQTJr1_faeF","vid"],
     ]},
     {d:2, iso:"2026-12-16", topic:"Transformations of Log Functions", num:"7.2", note:D("13GOiPK5boMj3sWbcmcJg4zxp3xS1dkzx"), ans:"" /* key: D("1GbWlKu3l3Wxj8E3eqgRmJCj4eSYyZ-uL") */, extras:[
+      ["Core Concepts: Graphs of Logarithmic Functions (answers included)",D("1P-ifkh5eLZds3hQ7Q_noe8r7D8OwkXvB"),"skills"],
       ["Mr. Cioffi: The Log Function and Its Transformations (9 min)","https://www.youtube.com/watch?v=t9eVYrIMm9o","vid"],
       ["Ms. Havrot: Transformations of Log Functions (8.2)","https://www.youtube.com/watch?v=VkzUJunpmgs","vid"],
       ["Transformations of Exp & Log Functions Worksheet","https://www.jensenmath.ca/s/hw7s-63-transformations-of-expo-and-log.pdf","doc"],
@@ -518,11 +521,13 @@ const COURSE = {
       ["Ms. Havrot: Chapter 8 Practice Test","https://www.youtube.com/watch?v=KiiSCpaPdj8","vid"],
     ]},
     {d:7, iso:"2027-01-06", topic:"Laws of Logs", num:"7.5", note:D("1_2W01Ch6TbxS6LdQrM51dXQ1-5Shn2qA"), ans:"" /* key: D("1yjfmYTvg2RGK4vlUxTDaZa_44Z-LAizM") */, extras:[
+      ["Core Concepts: Laws of Logarithms (answers included)",D("1bC5LnGzchOfQzZIjPFuG-JBTwxPmmn70"),"skills"],
       ["Mr. Cioffi: Laws of Logarithms (8 min)","https://www.youtube.com/watch?v=sUcgjaN78i4","vid"],
       ["Ms. Havrot: Laws of Logarithms (8.4, 16 min)","https://www.youtube.com/watch?v=0hWFXTZyEZA","vid"],
       ["Logarithm Fundamentals","https://www.youtube.com/watch?v=cEvgcoyZvB4","vid"],
     ]},
     {d:8, iso:"2027-01-07", topic:"Solving Exponential Equations", num:"7.6", note:D("1pru8L9Q0bSjRkSCQEmYeHLW8ZjuuRn81"), ans:"" /* key: D("1n_8CGUzH2NO4Zukqu_vtUNqoU3gbYMA9") */, extras:[
+      ["Core Concepts: Solving Exponential Equations (answers included)",D("1Ql9SWOHeSt6vRXFn4g7dVKHPH2gX4gKu"),"skills"],
       ["Khan Academy: Solving an Exponential Equation with Logs (3 min)","https://www.youtube.com/watch?v=R443Db-wJ5o","vid"],
       ["Mr. Cioffi: Solving Exponential Equations (12 min)","https://www.youtube.com/watch?v=jvBrGs01VHc","vid"],
       ["Ms. Havrot: Solving Exponential Equations (8.5)","https://www.youtube.com/watch?v=jcuJ05GbtDM","vid"],
@@ -530,6 +535,7 @@ const COURSE = {
       ["Answers","https://www.jensenmath.ca/s/hw4t3-71-and-72-solving-exponential-equations.pdf","ans"],
     ]},
     {d:9, iso:"2027-01-08", topic:"Solving Logarithmic Equations", num:"7.7", note:D("1fBTwREDutzztfmUI0o53y1-5pmV8DRVJ"), ans:"" /* key: D("1Idya7RXInf_3LCldpxtSttUj9xz3Q3U1") */, extras:[
+      ["Core Concepts: Solving Logarithmic Equations (answers included)",D("1zeYUIzM1WJT1lXtiWkvzaY6EtbPYeiYm"),"skills"],
       ["Solving Log Equations: Easy, Medium, Hard (6 min)","https://www.youtube.com/watch?v=HFO6E2eylo8","vid"],
       ["Solving Logarithmic Equations, 5 Examples (11 min)","https://www.youtube.com/watch?v=kBeHeTIcZ98","vid"],
       ["Ms. Havrot: Solving Logarithmic Equations (8.6)","https://www.youtube.com/watch?v=vlDKADJsnXk","vid"],
@@ -538,6 +544,7 @@ const COURSE = {
     ]},
     {d:10, iso:"2027-01-11", topic:"Work Period", note:"", ans:"", extras:[]},
     {d:11, iso:"2027-01-12", topic:"Solving Problems with Log & Exp Functions", num:"7.8", note:D("18T8fp54x1aOBlmrjpGQNC_25DMnNEKLm"), ans:"" /* key: D("1PxdOQAmMqVg2X9atSYlPMFWv6DV_esMN") */, extras:[
+      ["Core Concepts: Exponential Growth and Decay (answers included)",D("1jg5KARiBxvjIDqaaQpvRwnelO_Hve2dW"),"skills"],
       ["Extra Word Problems",D("1gYzFpvAb-EpoETfuOBKKMdGAGuzYaWt9"),"doc"],
       ["Khan Academy: Exponential Growth and Decay Word Problems (7 min)","https://www.youtube.com/watch?v=m5Tf6vgoJtQ","vid"],
       ["JensenMath: Applications of Logarithms (full lesson, 13 min)","https://www.youtube.com/watch?v=KNEdVMCQIYY","vid"],
