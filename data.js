@@ -423,11 +423,13 @@ const COURSE = {
       ["Trig Fundamentals","https://www.youtube.com/watch?v=yBw67Fb31Cs","vid"],
     ]},
     {d:2, iso:"2026-11-30", topic:"Equivalent Trig Functions", num:"6.2", note:D("1ELwi1OrzH0sTgDod8ets-8WqV0jSDlxv"), ans:"" /* key: D("1pORaiLhsfDekXtUmGZhyXSTAbfWVm2Tb") */, extras:[
+      ["Core Concepts: Exact Values at Any Angle (answers included)",D("1xdxI8StPJ3iyaZv7N29hlgehumQjFMGe"),"skills"],
       ["Lesson Video","https://youtu.be/TyZBzrScTy0","vid"],
       ["Cofunction Identities, Explained (4 min)","https://www.youtube.com/watch?v=AYuSNvDWsHM","vid"],
       ["Mr. Cioffi: Exploring Equivalent Trig Functions (10 min)","https://www.youtube.com/watch?v=u11mAXy-u9k","vid"],
     ]},
     {d:3, iso:"2026-12-01", topic:"Compound Angle Formulas", num:"6.3", note:D("1OEooe5ssfaX5nYtddw2CKdRanFwHW0D6"), ans:"" /* key: D("1sNg8aOicWr4-MF0h1kLS9cl3eZeb1-KR") */, extras:[
+      ["Core Concepts: Compound and Double Angle Formulas (answers included)",D("1fsaZTXC2_I8EP56a1dSAcJ2R6VxPssTa"),"skills"],
       ["Trig Formula Sheet (given on test)","https://docs.google.com/document/d/1gyyytcT3ASFSil86hQ84eD7yX9DD2_iU4d2CCzgui9I/edit","doc"],
       ["Sum and Difference Formulas (7 min)","https://www.youtube.com/watch?v=6raOSn1dl4A","vid"],
       ["Mr. Cioffi: Compound Angle Formulas (16 min)","https://www.youtube.com/watch?v=PuNWzz3Asg4","vid"],
@@ -444,6 +446,7 @@ const COURSE = {
       ["Trig Identities Check-in Answers",D("18_76pPLZVhYuaka0JyO-pr3pnX7PZovZ"),"ans"],
     ]},
     {d:6, iso:"2026-12-04", topic:"Proving Trig Identities", num:"6.5", note:D("1Qs4QCd-Cw1YBduSUpx01uYVRpD135657"), ans:"" /* key: D("122Ndao4yP2mlKPYRJf4TQ60FVLI5xSC0") */, extras:[
+      ["Core Concepts: Proving Identities (answers included)",D("1gO0OjoiiYQ4wnSLw3YbEVILY85aAa4V7"),"skills"],
       ["4 Tips for Simplifying Trig Identities (10 min)","https://www.youtube.com/watch?v=DVvoBrX83Y8","vid"],
       ["Mr. Cioffi: Proving Trig Identities (14 min)","https://www.youtube.com/watch?v=hdPiKg4Ibrs","vid"],
       ["Proving Trig Identities","https://www.youtube.com/watch?v=iG5KxwvOINQ","vid"],
@@ -457,6 +460,7 @@ const COURSE = {
       ["Professor Dave: Verifying Trig Identities (9 min)","https://www.youtube.com/watch?v=YYKGkYkKeMM","vid"],
     ]},
     {d:8, iso:"2026-12-08", topic:"Solving Linear Trig Equations", num:"6.7", note:D("1xW-ARnAbyATAGYQY-d4y6TlbwMaO_-YS"), ans:"" /* key: D("1a-IyCdKuPTSp9TU-Ro6IE91IT_bIlX6S") */, extras:[
+      ["Core Concepts: Solving Trig Equations (answers included)",D("1q3rmDJK1HwoeF4qpQ13gWG2e9BBg1IlM"),"skills"],
       ["Solving Trig Equations with the Unit Circle (6 min)","https://www.youtube.com/watch?v=GCX7k3ildN0","vid"],
       ["Mr. Cioffi: Solving Linear Trig Equations (19 min)","https://www.youtube.com/watch?v=WW-Bb4MlQgU","vid"],
       ["Solving Linear Trig Equations","https://www.youtube.com/watch?v=Z2z5zm-sCFE","vid"],
