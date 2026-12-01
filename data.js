@@ -422,7 +422,7 @@ const COURSE = {
       ["Trigonometry Review","https://www.youtube.com/watch?v=mhd9FXYdf4s","vid"],
       ["Trig Fundamentals","https://www.youtube.com/watch?v=yBw67Fb31Cs","vid"],
     ]},
-    {d:2, iso:"2026-11-30", topic:"Equivalent Trig Functions", num:"6.2", note:D("1ELwi1OrzH0sTgDod8ets-8WqV0jSDlxv"), ans:"" /* key: D("1pORaiLhsfDekXtUmGZhyXSTAbfWVm2Tb") */, extras:[
+    {d:2, iso:"2026-11-30", topic:"Equivalent Trig Functions", num:"6.2", note:D("1ELwi1OrzH0sTgDod8ets-8WqV0jSDlxv"), ans:D("1pORaiLhsfDekXtUmGZhyXSTAbfWVm2Tb") /* key: D("1pORaiLhsfDekXtUmGZhyXSTAbfWVm2Tb") */, extras:[
       ["Core Concepts: Exact Values at Any Angle (answers included)",D("1xdxI8StPJ3iyaZv7N29hlgehumQjFMGe"),"skills"],
       ["Lesson Video","https://youtu.be/TyZBzrScTy0","vid"],
       ["Cofunction Identities, Explained (4 min)","https://www.youtube.com/watch?v=AYuSNvDWsHM","vid"],
