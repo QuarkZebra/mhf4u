@@ -176,6 +176,7 @@ const COURSE = {
     ]},
     {d:17, iso:"2026-09-24", topic:"Review", flag:"review", noteLabel:"Unit Review", ansLabel:"Answers",
       note:D("1tgd8tAWNrjrWStDTuG3Silp9dYItqU3Y"), ans:D("1sJGLB5I4XXF3DynZqWGzs7B5q4B4WFm5") /* key: D("1sJGLB5I4XXF3DynZqWGzs7B5q4B4WFm5") */, extras:[
+      ["Unit 1 Summary",D("1sgtndAgPfBV-904_DipmCk6bjaD2YREr"),"summary"],
       ["Review Learning Goals & Success Criteria","https://docs.google.com/document/d/1PM-Pt9rS_Bh1LQl8MU7-IcBnvwCZgj3dwJXL6Ghl7E0/edit","doc"],
       ["LG/SC with Possible Questions & Solutions",D("11ghnyya9SE1PYG3VXTOaKdcJt8iM1h5J"),"doc"],
       ["Practice Test",D("1ziRAF3iiRMCg2OfhBgeKtEdyA2OMxuC9"),"doc"],
@@ -238,6 +239,7 @@ const COURSE = {
     ]},
     {d:10, iso:"2026-10-13", topic:"Review", flag:"review", noteLabel:"Unit Review", ansLabel:"Answers",
       note:D("1xCAJMXLOJ8KjM-6qnuBchq8Vm_wtm9QU"), ans:D("1KLxKlsFt-hF6EBgDiztsqgsg3GcZpSxU") /* key: D("1KLxKlsFt-hF6EBgDiztsqgsg3GcZpSxU") */, extras:[
+      ["Unit 2 Summary",D("1rSsxO6TVbGK9xin7aFJ-ed8GfgAELFO-"),"summary"],
       ["Extra Review (with Solutions)","https://drive.google.com/file/d/1xddZb4Bol5aKVpwC03rCwhafcDd-bYKe/view","doc"],
       ["Sketching Worksheet",D("1sSdTYJEhghFtaq0PIe4S5XSCcEaWsIXf"),"doc"],
       ["Answers",D("1WpZNJWm2l6kGe3Vs-ueBXUkDSgJEnleE"),"ans"],
@@ -556,6 +558,7 @@ const COURSE = {
     ]},
     {d:13, iso:"2027-01-14", topic:"Review", flag:"review", noteLabel:"Unit Review", ansLabel:"Answers",
       note:D("1cm1AvRoBoWyJu-9GPIUJElTpevDQohu-"), ans:"" /* key: D("1R1AOje26qC3tUhunqRbSEc_YkPz8vg_S") */, extras:[
+      ["Unit 7 Summary",D("1YDzfiDr239AYVm_tWpqX30AIZucsc8VT"),"summary"],
       ["Core Concepts Review",D("1YRjjcs6_faGSWZHdP6mdav7rMeBLAeR-"),"skills"], ["Solutions",D("1JeYeNDDglT8Yc1atcmjKtbS6mPkEO9nV"),"ans"],
       ["Practice Test",D("1iY7Fv4H4pvzIvH_DLZLPvPTvbUUQ1s9T"),"doc"],
       ["Answers",D("1iYTNlBzH-RTyQhQvvJOgV8ifTnTqBbJD"),"ans"],
