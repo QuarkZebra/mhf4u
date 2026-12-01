@@ -428,7 +428,7 @@ const COURSE = {
       ["Cofunction Identities, Explained (4 min)","https://www.youtube.com/watch?v=AYuSNvDWsHM","vid"],
       ["Mr. Cioffi: Exploring Equivalent Trig Functions (10 min)","https://www.youtube.com/watch?v=u11mAXy-u9k","vid"],
     ]},
-    {d:3, iso:"2026-12-01", topic:"Compound Angle Formulas", num:"6.3", note:D("1OEooe5ssfaX5nYtddw2CKdRanFwHW0D6"), ans:"" /* key: D("1sNg8aOicWr4-MF0h1kLS9cl3eZeb1-KR") */, extras:[
+    {d:3, iso:"2026-12-01", topic:"Compound Angle Formulas", num:"6.3", note:D("1OEooe5ssfaX5nYtddw2CKdRanFwHW0D6"), ans:D("1sNg8aOicWr4-MF0h1kLS9cl3eZeb1-KR") /* key: D("1sNg8aOicWr4-MF0h1kLS9cl3eZeb1-KR") */, extras:[
       ["Core Concepts: Compound and Double Angle Formulas (answers included)",D("1fsaZTXC2_I8EP56a1dSAcJ2R6VxPssTa"),"skills"],
       ["Trig Formula Sheet (given on test)","https://docs.google.com/document/d/1gyyytcT3ASFSil86hQ84eD7yX9DD2_iU4d2CCzgui9I/edit","doc"],
       ["Sum and Difference Formulas (7 min)","https://www.youtube.com/watch?v=6raOSn1dl4A","vid"],
