@@ -34,7 +34,7 @@
 
    To SAVE TIME:
 
-   git add . && git commit -m "5.2 Hudgin Practice added" && git push origin main
+   git add . && git commit -m "Dec 3 extra gone" && git push origin main
 
    ═══════════════════════════════════════════════════════════ */
 
@@ -445,7 +445,6 @@ const COURSE = {
     ]},
     {d:5, iso:"2026-12-03", topic:"Practice Quiz", flag:"quiz",
       noteLabel:"Practice Quiz", ansLabel:"Answers", note:D("1z6NUzENqs39aipBO5bpczEc8pFVC0WbM"), ans:"" /* key: D("1pP6X7ZGWfwwgMNiHyzGHrKmwsQww61-D") */, extras:[
-      ["Trig Identities Check-in Answers",D("18_76pPLZVhYuaka0JyO-pr3pnX7PZovZ"),"ans"],
     ]},
     {d:6, iso:"2026-12-04", topic:"Proving Trig Identities", num:"6.5", note:D("1Qs4QCd-Cw1YBduSUpx01uYVRpD135657"), ans:"" /* key: D("122Ndao4yP2mlKPYRJf4TQ60FVLI5xSC0") */, extras:[
       ["Core Concepts: Proving Identities (answers included)",D("1gO0OjoiiYQ4wnSLw3YbEVILY85aAa4V7"),"skills"],
