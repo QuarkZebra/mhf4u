@@ -68,6 +68,7 @@ body.vc #vcur{display:block}
 #vcur .ghosts,#vcur .theme,#vcur .hud{opacity:0;transition:opacity .2s}
 #vcur.on .ghosts,#vcur.on .theme,#vcur.on .hud{opacity:1}
 #vcur.hid .ghosts,#vcur.hid .theme,#vcur.hid .hud{opacity:0}
+#vcur.on:not(.lk) .theme{opacity:0}   /* 3 Dec 2026: off a link the normal pointer shows */
 #vcur .lbl{font-family:var(--mono);font-size:10px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round;transition:opacity .15s}
 #vcur .skull,#vcur .haz{opacity:0;transition:opacity .12s;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
 #vcur .pt{stroke:var(--bg);stroke-width:1.5;transition:transform .12s;transform-origin:center;transform-box:fill-box}
@@ -75,7 +76,7 @@ body.vc #vcur{display:block}
 #vcur .ax{fill:none;stroke-width:1.2;stroke-dasharray:2 3;opacity:.6}
 #vcur .ghosts rect{filter:drop-shadow(0 0 2px currentColor)}
 #vcur .bz{fill:none;stroke-width:1.5;opacity:0}
-@media(hover:hover) and (pointer:fine){body.vc,body.vc *{cursor:none!important}body.vc input,body.vc textarea{cursor:auto!important}}
+@media(hover:hover) and (pointer:fine){body.vc.vlk,body.vc.vlk *{cursor:none!important}body.vc input,body.vc textarea{cursor:auto!important}}
 .page{max-width:1080px;margin:0 auto;padding:2.5rem 1.5rem 4rem;position:relative;z-index:1}
 
 /* Today hero — click it to jump to that day in the table */
@@ -1230,15 +1231,11 @@ function drawStatic(){
 if(reduce)drawStatic();else bgRaf=requestAnimationFrame(loop);
 
 /* ══════════ MHF4U cursor: the point on a function ══════════
-   A point with a small set of axes. It drops samples along its path and
-   nothing else: no line is ever drawn to the pointer (23 Oct 2026, Matt:
-   lines connecting to the pointer as it moves had to go). Over a link the
-   point becomes a small bullseye in the link's colour (three rings) and
-   the axes reach a little further. A hard stop draws nothing and so does
-   landing on a link or a header control. The only particles left are
-   the path samples. */
+   Shown only over a link (3 Dec 2026): a point with small axes and a
+   bullseye in the link's colour. Off a link the normal pointer shows;
+   no trail, no speed effects. */
 const THEME={
-  samples:true,
+  samples:false,
   subject(name){return /polynomial/i.test(name)?"poly":/rational/i.test(name)?"rat":/trig/i.test(name)?"trig":/exponential|logarithm/i.test(name)?"exp":/function/i.test(name)?"fn":""},
   init(S){
     const cs=getComputedStyle(document.documentElement);
@@ -1333,7 +1330,6 @@ const THEME={
       S.kind=t?subject(t):"";S.entered=performance.now();
       S.mx=e.clientX;S.my=e.clientY;S.now=performance.now();   // the pointer may have jumped here before its move event
       S.tgt=t;if(t&&THEME.enter)THEME.enter(S);
-      if(t&&t.closest("header")){S.now=performance.now();S.mx=e.clientX;S.my=e.clientY;(THEME.hello||THEME.burst)(S)}   // a top-of-page control: the site's hello (or its burst) greets the pointer
     }
   });
   document.addEventListener("mouseout",e=>{if(!e.relatedTarget){tgt=null;hide=false}});
@@ -1358,12 +1354,9 @@ const THEME={
       else{S.on=true;S.rect=r}
     }
     S.boost+=((S.on?1:0)-S.boost)*.2;
+    const lk=S.on&&!hide;if(lk!==S.lk){S.lk=lk;svg.classList.toggle("lk",lk);document.body.classList.toggle("vlk",lk)}   /* 3 Dec 2026 (Matt): the site's glyph only over a link; no trail, no speed effects */
     S.c=S.on&&tcol?tcol:accent();
     S.fast=Math.max(0,Math.min(1,(S.sp-FAST)/12));
-    if(THEME.samples&&S.sp>.8&&!hide&&Math.hypot(S.mx-ldx,S.my-ldy)>=10){S.drop(S.mx,S.my,THEME.sampleColor?THEME.sampleColor(S):S.c,1400,THEME.sample?THEME.sample(S):null);ldx=S.mx;ldy=S.my}
-    pk=Math.max(S.sp,pk*.94);
-    if(pk>26&&S.sp<5&&!burst){burst=true;THEME.burst(S)}
-    if(pk<10)burst=false;
     S.samples.length=0;
     for(let i=live.length-1;i>=0;i--){
       const g=live[i],age=now-g.born;
