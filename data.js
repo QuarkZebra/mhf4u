@@ -438,7 +438,7 @@ const COURSE = {
       ["Proving Compound Angle Formulas","https://www.youtube.com/watch?v=zpyPTBgUqkQ","vid"],
       ["Using Compound Angles to Solve Problems","https://www.youtube.com/watch?v=sU2pyMR8GZ4","vid"],
     ]},
-    {d:4, iso:"2026-12-02", topic:"Double Angle Formula", num:"6.4", note:D("1U2wjAsyDjIhPXm5KqTjlYSv4IrXLas_k"), ans:"" /* key: D("1DhO0vzkdSt_9E2L-DArnoJDAUCx2wOZw") */, extras:[
+    {d:4, iso:"2026-12-02", topic:"Double Angle Formula", num:"6.4", note:D("1U2wjAsyDjIhPXm5KqTjlYSv4IrXLas_k"), ans:D("1DhO0vzkdSt_9E2L-DArnoJDAUCx2wOZw") /* key: D("1DhO0vzkdSt_9E2L-DArnoJDAUCx2wOZw") */, extras:[
       ["How to Use Double Angle Formulas (8 min)","https://www.youtube.com/watch?v=PIvs1k-PV_s","vid"],
       ["Mr. Cioffi: Double Angle Formulas (11 min)","https://www.youtube.com/watch?v=kHa9zOxEQ6I","vid"],
       ["Double Angle Identities & Examples","https://www.youtube.com/watch?v=SE5SBTgrwH8","vid"],
