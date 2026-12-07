@@ -453,7 +453,7 @@ const COURSE = {
       ["Proving Trig Identities","https://www.youtube.com/watch?v=iG5KxwvOINQ","vid"],
       ["Proving More Trig Identities","https://www.youtube.com/watch?v=rqOynMOkAXQ","vid"],
     ]},
-    {d:7, iso:"2026-12-07", topic:"Proving Trig Identities II", num:"6.6", note:D("1f_Kq1nVU7L5UB0hKF_4_hUsdIhvKtQi1"), ans:"" /* key: D("1QyOQRE0TpppesZYGsd5OEvdpIcrtBKhe") */, extras:[
+    {d:7, iso:"2026-12-07", topic:"Proving Trig Identities II", num:"6.6", note:D("1f_Kq1nVU7L5UB0hKF_4_hUsdIhvKtQi1"), ans:D("1QyOQRE0TpppesZYGsd5OEvdpIcrtBKhe") /* key: D("1QyOQRE0TpppesZYGsd5OEvdpIcrtBKhe") */, extras:[
       ["Extra Trig Identities",D("1XGtsmcXo3n9EVhrQxQgqYJLtGStxaCMv"),"doc"],
       ["Answers",D("1aXSMy1NrcpMiX3HuSC0NwWUAfkYrblxT"),"ans"],
       ["Level 5 Trig Identities",D("1ehIH3B6lwez7d03K2_XIc-IjOSHkgIs9"),"doc"],
