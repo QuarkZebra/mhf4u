@@ -460,7 +460,7 @@ const COURSE = {
       ["Answers",D("1fJ_IjgjEK8NXMVhjlg2WMfGleUcJ3WNM"),"ans"],
       ["Professor Dave: Verifying Trig Identities (9 min)","https://www.youtube.com/watch?v=YYKGkYkKeMM","vid"],
     ]},
-    {d:8, iso:"2026-12-08", topic:"Solving Linear Trig Equations", num:"6.7", note:D("1xW-ARnAbyATAGYQY-d4y6TlbwMaO_-YS"), ans:"" /* key: D("1a-IyCdKuPTSp9TU-Ro6IE91IT_bIlX6S") */, extras:[
+    {d:8, iso:"2026-12-08", topic:"Solving Linear Trig Equations", num:"6.7", note:D("1xW-ARnAbyATAGYQY-d4y6TlbwMaO_-YS"), ans:D("1a-IyCdKuPTSp9TU-Ro6IE91IT_bIlX6S") /* key: D("1a-IyCdKuPTSp9TU-Ro6IE91IT_bIlX6S") */, extras:[
       ["Core Concepts: Solving Trig Equations (answers included)",D("1q3rmDJK1HwoeF4qpQ13gWG2e9BBg1IlM"),"skills"],
       ["Solving Trig Equations with the Unit Circle (6 min)","https://www.youtube.com/watch?v=GCX7k3ildN0","vid"],
       ["Mr. Cioffi: Solving Linear Trig Equations (19 min)","https://www.youtube.com/watch?v=WW-Bb4MlQgU","vid"],
