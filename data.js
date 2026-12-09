@@ -466,7 +466,7 @@ const COURSE = {
       ["Mr. Cioffi: Solving Linear Trig Equations (19 min)","https://www.youtube.com/watch?v=WW-Bb4MlQgU","vid"],
       ["Solving Linear Trig Equations","https://www.youtube.com/watch?v=Z2z5zm-sCFE","vid"],
     ]},
-    {d:9, iso:"2026-12-09", topic:"Solving Quadratic Trig Equations", num:"6.8", note:D("1SBTGaXhhlp1psDTaLqmUCjJncLOasp9D"), ans:"" /* key: D("1D0INtlTpRHaLohs-0v9O_jNPzzUbmd4M") */, extras:[
+    {d:9, iso:"2026-12-09", topic:"Solving Quadratic Trig Equations", num:"6.8", note:D("1SBTGaXhhlp1psDTaLqmUCjJncLOasp9D"), ans:D("1D0INtlTpRHaLohs-0v9O_jNPzzUbmd4M") /* key: D("1D0INtlTpRHaLohs-0v9O_jNPzzUbmd4M") */, extras:[
       ["Mr. Cioffi: Solving Quadratic Trig Equations (19 min)","https://www.youtube.com/watch?v=W2g6n6o0emE","vid"],
       ["Solving Quadratic Trig Equations","https://www.youtube.com/watch?v=NqxLu7E00uE","vid"],
     ]},
