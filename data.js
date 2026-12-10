@@ -476,6 +476,7 @@ const COURSE = {
       ["Core Concepts Review",D("1TyZLPVzYatr0yEJDWBm3LqSg4tXr9-Es"),"skills"], ["Solutions",D("1bF6mkDdQTJYqMjeqhjISuwQN65QxS1Cp"),"ans"],
       ["Practice Tests (Hudgin)",D("1VLV6ITAq9IWBPbJSdsq7pi8pbk2b9plT"),"doc"],
       ["Answers",D("16nDXz6px2P8KvPCcWEcVTxbvwvFQUHu0"),"ans"],
+      ["Challenge Trig Identities (with Solutions)",D("1OatL59ZkMLsfscsKsDDE-vkKfb2AGgnu"),"doc"],
     ]},
     {d:11, iso:"2026-12-11", topic:"Review II", flag:"review", note:"", ans:"", extras:[
       ["Ms. Havrot: Chapter 7 Practice Test","https://www.youtube.com/watch?v=Wo06EElyhKw","vid"],
