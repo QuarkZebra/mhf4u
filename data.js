@@ -471,7 +471,7 @@ const COURSE = {
       ["Solving Quadratic Trig Equations","https://www.youtube.com/watch?v=NqxLu7E00uE","vid"],
     ]},
     {d:10, iso:"2026-12-10", topic:"Review", flag:"review", noteLabel:"Unit Review", ansLabel:"Answers",
-      note:D("1uJx3N_X6mKxbAb8XT_pL9mipogQUqMeU"), ans:"" /* key: D("1b582rBAF_MYPpYrQc9Io9W7CJXUzhCNI") */, extras:[
+      note:D("1uJx3N_X6mKxbAb8XT_pL9mipogQUqMeU"), ans:D("1b582rBAF_MYPpYrQc9Io9W7CJXUzhCNI") /* key: D("1b582rBAF_MYPpYrQc9Io9W7CJXUzhCNI") */, extras:[
       ["Unit 6 Summary",D("1rWIPu9wwE9cWdGxgzA1YVETeyPs6_thF"),"summary"],
       ["Core Concepts Review",D("1TyZLPVzYatr0yEJDWBm3LqSg4tXr9-Es"),"skills"], ["Solutions",D("1bF6mkDdQTJYqMjeqhjISuwQN65QxS1Cp"),"ans"],
       ["Practice Tests (Hudgin)",D("1VLV6ITAq9IWBPbJSdsq7pi8pbk2b9plT"),"doc"],
