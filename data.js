@@ -486,7 +486,7 @@ const COURSE = {
 
   /* ── UNIT 7 ─────────────────────────────────────────────── */
   {name:"Exponentials & Logarithms", days:[
-    {d:1, iso:"2026-12-15", topic:"Log Review", num:"7.1", note:D("17g_TdvGCblRGAC7l1xb63KZUgtPXaXLn"), ans:"" /* key: D("1ZQL_FSBBJsillhQZUvsbEYzPEijx1Exb") */, extras:[
+    {d:1, iso:"2026-12-15", topic:"Log Review", num:"7.1", note:D("17g_TdvGCblRGAC7l1xb63KZUgtPXaXLn"), ans:D("1ZQL_FSBBJsillhQZUvsbEYzPEijx1Exb") /* key: D("1ZQL_FSBBJsillhQZUvsbEYzPEijx1Exb") */, extras:[
       ["Core Concepts: Powers and Exponents (answers included)",D("1pn5Mm9HLPfRgS7zFWIw353iL9zaqTV3Q"),"skills"],
       ["Core Concepts: Logarithms Are Exponents (answers included)",D("1_M_pG8edmlPvukY0psr5txu1PXOnEjYE"),"skills"],
       ["Unit 7 Prerequisite Skills (answers included)",D("14b4QE3lHaR-0bmitGCG-SJa_WcPIS4OK"),"skills"],
