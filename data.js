@@ -494,7 +494,7 @@ const COURSE = {
       ["Short-cut to Solve ANY Problem","https://www.youtube.com/watch?v=dQw4w9WgXcQ","vid"],
       ["Ms. Havrot’s Videos: Exponentials & Logs","https://www.youtube.com/watch?v=w-2ku9QNYlA&list=PLGinkJ_ZMO2HQwGf8mAmHGPQTJr1_faeF","vid"],
     ]},
-    {d:2, iso:"2026-12-16", topic:"Transformations of Log Functions", num:"7.2", note:D("13GOiPK5boMj3sWbcmcJg4zxp3xS1dkzx"), ans:"" /* key: D("1GbWlKu3l3Wxj8E3eqgRmJCj4eSYyZ-uL") */, extras:[
+    {d:2, iso:"2026-12-16", topic:"Transformations of Log Functions", num:"7.2", note:D("13GOiPK5boMj3sWbcmcJg4zxp3xS1dkzx"), ans:D("1GbWlKu3l3Wxj8E3eqgRmJCj4eSYyZ-uL") /* key: D("1GbWlKu3l3Wxj8E3eqgRmJCj4eSYyZ-uL") */, extras:[
       ["Core Concepts: Graphs of Logarithmic Functions (answers included)",D("1P-ifkh5eLZds3hQ7Q_noe8r7D8OwkXvB"),"skills"],
       ["Mr. Cioffi: The Log Function and Its Transformations (9 min)","https://www.youtube.com/watch?v=t9eVYrIMm9o","vid"],
       ["Ms. Havrot: Transformations of Log Functions (8.2)","https://www.youtube.com/watch?v=VkzUJunpmgs","vid"],
